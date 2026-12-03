@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T01:03:10.508Z",
+  "generated_at": "2026-12-03T06:07:04.255Z",
   "source": "live+snapshot",
   "notes": "Plausible monthly downtime synthesised from publicly-documented GitHub incidents and component launch dates. Use scripts/fetch-data.js for live data.",
   "minutes_per_month": 43200,
@@ -854,7 +854,7 @@
       6,
       12.9,
       4.4,
-      430.3,
+      362.8,
       357.7,
       6
     ],
@@ -985,7 +985,7 @@
       4.8,
       8.8,
       4.3,
-      191.9,
+      124.3,
       237.7,
       12.2
     ],
@@ -1247,7 +1247,7 @@
       12.7,
       5.9,
       2.9,
-      1198.6,
+      1131,
       953,
       3.9
     ],
@@ -1741,10 +1741,7 @@
   ],
   "current_month": "2026-12",
   "partial": {
-    "git": {
-      "128": true
-    },
-    "api": {
+    "webhooks": {
       "128": true
     },
     "issues": {
@@ -1753,16 +1750,19 @@
     "prs": {
       "128": true
     },
-    "webhooks": {
+    "actions": {
+      "128": true
+    },
+    "git": {
+      "128": true
+    },
+    "api": {
       "128": true
     },
     "pages": {
       "128": true
     },
     "notifications": {
-      "128": true
-    },
-    "actions": {
       "128": true
     },
     "packages": {
