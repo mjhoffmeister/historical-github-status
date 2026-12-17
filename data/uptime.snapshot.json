@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:38:43.266Z",
+  "generated_at": "2026-12-17T12:16:58.080Z",
   "source": "snapshot",
   "notes": "Plausible monthly downtime synthesised from publicly-documented GitHub incidents and component launch dates. Use scripts/fetch-data.js for live data.",
   "minutes_per_month": 43200,
